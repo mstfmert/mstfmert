@@ -9,7 +9,7 @@ Istanbul, Türkiye · open to fully remote roles worldwide · [LinkedIn](https:/
 | Project | What it is |
 | --- | --- |
 | **[Tezgah](https://github.com/mstfmert/tezgah)** | A second-hand marketplace: multi-module Kotlin and Jetpack Compose app with a Ktor + PostgreSQL backend. Real-time chat, offline-first feed, Play Integrity, certificate pinning, 239 automated tests and CI. |
-| **[Shelfwise](https://github.com/mstfmert/shelfwise)** | A React Native (Expo, TypeScript) grocery scanner and pantry tracker. Reads printed expiry dates on the device, suggests recipes for food that expires soon, has a home screen widget; WCAG 2.1 AA, 315 Jest tests and Maestro flows. |
+| **[Shelfwise](https://github.com/mstfmert/shelfwise)** | A React Native (Expo, TypeScript) grocery scanner and pantry tracker. Reads printed expiry dates on the device, suggests recipes for food that expires soon, has a home screen widget; WCAG 2.1 AA, 315 Jest tests and Maestro flows. [Download the APK](https://github.com/mstfmert/shelfwise/releases/latest). |
 | **[Secure Notes](https://github.com/mstfmert/secure-notes-android)** | Encrypted notes with offline end-to-end sharing between nearby phones: SQLCipher with a Keystore-wrapped key, X25519, HKDF, AES-256-GCM and safety numbers; 92 tests run in CI on an emulator. |
 | **[Döngü](https://github.com/mstfmert/dongu-showcase)** | A privacy-first Flutter health app with zero-knowledge end-to-end sync through a self-hosted Node.js server that stores only ciphertext; 360+ app tests and 40+ server tests. |
 
